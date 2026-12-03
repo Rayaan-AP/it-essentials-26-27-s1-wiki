@@ -1,17 +1,19 @@
 # Locaties
 
-De plaatsen waar dit universum zich afspeelt.
+Belangrijke plekken waar grote stappen in AI-onderzoek zijn gezet.
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+## Dartmouth College (VS)
 
-## VUL AAN
+Op deze universiteit in New Hampshire kwamen onderzoekers in de zomer van 1956 samen voor een conferentie. Hier werd de naam "Artificial Intelligence" voor het eerst gebruikt. Daarom wordt deze plek gezien als het startpunt van AI als apart vakgebied.
 
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
+## Universiteit van Toronto (Canada)
 
-## VUL AAN
+Dit was jarenlang de universiteit van Geoffrey Hinton en zijn onderzoeksgroep. Zijn studenten bouwden hier in 2012 AlexNet op gewone GPU's, terwijl bijna niemand nog geloofde in neurale netwerken. Die doorbraak zette de hele deep learning-golf in gang.
 
-VUL AAN
+## Google DeepMind (Londen)
 
-## VUL AAN
+In dit lab in Londen werken informatici en wiskundigen samen aan nieuwe AI-systemen. Hier bouwden ze onder andere AlphaGo, dat de wereldkampioen Go versloeg, en AlphaFold om eiwitstructuren te voorspellen.
 
-VUL AAN
+## Silicon Valley & San Francisco (VS)
+
+Rond San Francisco en Mountain View zitten grote AI-labs zoals Google Brain, OpenAI en Anthropic vlak bij elkaar. Hier ontstond de Transformer-architectuur uit 2017 en het grootste deel van de moderne taalmodellen.
